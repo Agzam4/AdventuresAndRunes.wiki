@@ -5,4 +5,4 @@
 
 ### [Game](#)
 
-### [Editor](#)
+### [Editor](https://github.com/Agzam4/AdventuresAndRunes/wiki/Editor)
