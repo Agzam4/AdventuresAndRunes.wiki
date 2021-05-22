@@ -1,8 +1,14 @@
-# Welcome to the Adventures & Runes wiki!
+# **Welcome to the Adventures & Runes wiki!**
 
-![](https://repository-images.githubusercontent.com/340653379/9c06a500-7393-11eb-9e70-6d9c9c8e9bae)
+***
+
+![](https://repository-images.githubusercontent.com/340653379/fec56b80-9e2d-11eb-9154-5309d6cb817e)
+
+***
 
 
-### [Game](#)
+## [Game]
 
-### [Editor](https://github.com/Agzam4/AdventuresAndRunes/wiki/Editor)
+## [Editor](https://github.com/Agzam4/AdventuresAndRunes/wiki/Editor)
+
+
