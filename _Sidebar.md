@@ -1,5 +1,5 @@
 # Game
-#### Player
+#### [Player](https://github.com/Agzam4/AdventuresAndRunes/wiki/Player)
 
 #### Blocks
 
