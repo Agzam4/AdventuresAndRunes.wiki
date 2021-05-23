@@ -3,6 +3,8 @@
 
 #### Blocks
 
-#### Enemies
+#### [Enemies ](https://github.com/Agzam4/AdventuresAndRunes/wiki/Enemies)
+
+***
 
 # [Editor](https://github.com/Agzam4/AdventuresAndRunes/wiki/Editor)
