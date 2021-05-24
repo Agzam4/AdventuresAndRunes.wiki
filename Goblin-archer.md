@@ -1,6 +1,6 @@
 # Goblin archer:
 ![](https://raw.githubusercontent.com/Agzam4/AdventuresAndRunes/main/Wiki/goblin_archer150.gif)
->   
+> Don't you think a forest without trees is strange?<br/> The goblin archers used ALL trees to make bows
 
 Health: | Attack: | Speed: |
 :-----: | :-----: | :----: |
